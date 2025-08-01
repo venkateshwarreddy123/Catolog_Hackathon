@@ -1,0 +1,16 @@
+{
+  "name": "polynomial-solver",
+  "version": "1.0.0",
+  "description": "Polynomial interpolation solver for finding secret coefficient",
+  "main": "solver.js",
+  "scripts": {
+    "start": "node solver.js",
+    "test": "node solver.js"
+  },
+  "dependencies": {
+    "fs": "^0.0.1-security"
+  },
+  "keywords": ["polynomial", "interpolation", "lagrange"],
+  "author": "",
+  "license": "MIT"
+} 
